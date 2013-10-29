@@ -8,3 +8,6 @@
 ### Grid 
 1. Improve nested records (tree like form)
 2. Frozen Columns
+
+### Fields
+1. Add ability to generate calendars to divs

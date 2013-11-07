@@ -8,6 +8,7 @@
 ### Grid 
 1. Improve nested records (tree like form)
 2. Frozen Columns
+3. Improve inline editing (needs drop down lists, enum)
 
 ### Fields
 1. Add ability to generate calendars to divs

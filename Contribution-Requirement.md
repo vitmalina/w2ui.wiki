@@ -42,5 +42,16 @@ if (some condition) {
 }
 ```
 Anything else is bad.
-
+4. Always use space after comma:
+```js
+// GOOD
+function name (param1, param2, param3) {
+   ...
+}
+```
+```js
+// BAD
+function name(param1,param2,param3) {
+   ...
+}
 I will add more as I encounter them.

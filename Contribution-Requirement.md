@@ -10,23 +10,22 @@ Your contributions are welcome and appreciated. However, I would like to lay dow
 
 5. Follow same code-style guidelines used in the files
 
-
 ### Style Guide
 
 I like my code to look pretty, and for your contribution to make it you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
 
 1. Indentation with tabs (1 tab = 4 spaces)
 2. Align variables and properties nicely
-Good:
 ```js
+// GOOD
 var obj = {
    prop1    : 1,
    otherVar : 2,
    prop3    : 3
 }
 ```
-Bad:
 ```js
+// BAD
 var obj = {
    prop1: 1,
    otherProp2: 2,
@@ -34,8 +33,8 @@ var obj = {
 }
 ```
 3. Conditional statements
-Good:
 ```js
+// GOOD
 if (some condition) {
 	...
 } else {
@@ -43,3 +42,5 @@ if (some condition) {
 }
 ```
 Anything else is bad.
+
+I will add more as I encounter them.

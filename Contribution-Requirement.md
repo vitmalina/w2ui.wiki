@@ -16,20 +16,30 @@ Your contributions are welcome and appreciated. However, I would like to lay dow
 I like my code to look pretty, and for your contribution to make it you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
 
 1. Indentation with tabs (1 tab = 4 spaces)
-2. Align variables and properties nicely \
-Good:\
+2. Align variables and properties nicely
+Good:
 ```js
 var obj = {
-	prop1		: 1,
-	otherProp2	: 2,
-	prop3		: 3
+   prop1    : 1,
+   otherVar : 2,
+   prop3    : 3
 }
 ```
-Bad:\
-```
+Bad:
+```js
 var obj = {
-prop1: 1,
-otherProp2: 2,
-prop3: 3
+   prop1: 1,
+   otherProp2: 2,
+   prop3: 3
 }
 ```
+3. Conditional statements
+Good:
+```js
+if (some condition) {
+	...
+} else {
+	...
+}
+```
+Anything else is bad.

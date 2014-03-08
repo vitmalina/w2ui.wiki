@@ -15,44 +15,58 @@ Your contributions are welcome and appreciated. However, I would like to lay dow
 I like my code to look pretty, and for your contribution to make it you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
 
 1. Indentation with tabs (1 tab = 4 spaces)
+
 2. Align variables and properties nicely
-```js
-// GOOD
-var obj = {
-   prop1    : 1,
-   otherVar : 2,
-   prop3    : 3
-}
-```
-```js
-// BAD
-var obj = {
-   prop1: 1,
-   otherProp2: 2,
-   prop3: 3
-}
-```
+   ```js
+   // GOOD
+   var obj = {
+      prop1    : 1,
+      otherVar : 2,
+      prop3    : 3
+   }
+   ```
+   ```js
+   // BAD
+   var obj = {
+      prop1: 1,
+      otherProp2: 2,
+      prop3: 3
+   }
+   ```
+
 3. Conditional statements
-```js
-// GOOD
-if (some condition) {
-	...
-} else {
-	...
-}
-```
-Anything else is bad.
+   ```js
+   // GOOD
+   if (some condition) {
+   	...
+   } else {
+   	...
+   }
+   ```
+   Anything else is bad.
+   * always use space after if and before (
+   * always use { and } (except when the whole statement is one line)
+
 4. Always use space after comma:
-```js
-// GOOD
-function name (param1, param2, param3) {
-   ...
-}
-```
-```js
-// BAD
-function name(param1,param2,param3) {
-   ...
-}
-```
+   ```js
+   // GOOD
+   function name (param1, param2, param3) {
+      ...
+   }
+   ```
+   ```js
+   // BAD
+   function name(param1,param2,param3) {
+      ...
+   }
+   ```
+
+5. Comments: alway put space after // or /* and before */
+   ```js
+   // GOOD
+   ```
+   ```js
+   //BAD
+   ```
+
 I will add more as I encounter them.

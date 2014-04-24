@@ -14,7 +14,7 @@ Your contributions are welcome and appreciated. However, I would like to lay dow
 
 I like my code to look pretty, and for your contribution to make it you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
 
-1. Indentation with tabs (1 tab = 4 spaces)
+1. Indentation with spaces (4 spaces per tab stop)
 
 2. Align variables and properties nicely
    ```js

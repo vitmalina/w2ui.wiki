@@ -1,10 +1,10 @@
 Your contributions are welcome and appreciated. However, I would like to lay down a few requirements to save your time (and mine) when you submit a pull request.
 
-1. Do not submit contributions with pure code-refactoring that provides no benefits of speed or features. I know you want the code look "your" way, so do I.
+1. Do not submit contributions with pure code-refactoring that provides no benefits of speed or features. I know you want the code to look "your" way, so do I.
 
 2. Bug fixes, small enhancements, some refactoring (where it makes sense) are welcome and it is the way most people contribute.
 
-3. If you changes are involved or you want to add some awesome new feature, talk to me before coding. It might save you lot of energy talking to me afterwards in your pull request.
+3. If your changes are involved or you want to add some awesome new feature, talk to me before coding. It might save you lot of energy talking to me afterwards in your pull request.
 
 4. Make sure your branch is up-to-date with current master. 
 

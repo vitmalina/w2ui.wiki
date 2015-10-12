@@ -11,4 +11,4 @@
 - [CRUD generator](https://github.com/githabas/ZF2-w2ui-CRUD-generator)
 - [Nemetris](http://www.nemetris.com)
 - [Mono Lead](https://github.com/aswzen/MonoLead)
-- [Open Chart Plugin](http://www.opencartplugins.net/quick_ordering/oc_1564/index.php?route=checkout/cart)
+- [Opencart Checkout Plugin](http://www.opencartplugins.net/quick_ordering/oc_1564/index.php?route=checkout/cart)

@@ -1,7 +1,3 @@
-[Project Home](http://w2ui.com)
-
-####Projects that use w2ui
-
 - [Pelicide Editor Demo](http://blurringexistence.net/pelicide-demo/)
 - [WebGL Viewer](http://datable.net/WebGL/Iris0.3.0_Demo/) 
 - [Real Max Management](https://dbs.realmax.org/demo/Login.php)

@@ -3,7 +3,7 @@
 - [Real Max Management](https://dbs.realmax.org/demo/Login.php)
 - [WX Form Builder](http://sourceforge.net/projects/wxformbuilder/)
 - [Web Store](http://www.sim3d.com/store/)
-- [Web Dashboard](www.nemetris.com)
+- [Web Dashboard](http://www.nemetris.com)
 - [CRUD generator](https://github.com/githabas/ZF2-w2ui-CRUD-generator)
 - [Nemetris](http://www.nemetris.com)
 - [Mono Lead](https://github.com/aswzen/MonoLead)

@@ -17,3 +17,4 @@
 - [TekTracker](http://www.dailymotion.com/za/relevance/universal/search/tektracker/1)
 - [INTO-CPS - electron based](https://github.com/into-cps/intocps-ui/releases)
 - [LibreOffice Online](https://www.libreoffice.org/download/libreoffice-online/)
+- [SmartExaminer Designer Online](https://designer.name)

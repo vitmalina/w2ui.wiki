@@ -18,3 +18,4 @@
 - [INTO-CPS - electron based](https://github.com/into-cps/intocps-ui/releases)
 - [LibreOffice Online](https://www.libreoffice.org/download/libreoffice-online/)
 - [SmartExaminer Designer Online](https://designer.name)
+- [Minimalistic Docker UI based on Flask, docker-py and w2ui](https://github.com/anselal/docker-isthmos)

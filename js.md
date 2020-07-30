@@ -1,4 +1,6 @@
-```
+##test js
+
+```js
 var janus = null;
 var server = "wss://janus-demo.matrixapl.net:8989/janus";
 var turn = "turn:turn.matrixapl.net:3478";

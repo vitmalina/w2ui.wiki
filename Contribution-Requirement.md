@@ -2,7 +2,7 @@ Your contributions are welcome and appreciated. However, I would like to lay dow
 
 1. Do not submit contributions with pure code-refactoring that provides no benefits of speed or features. I know you want the code to look "your" way, so do I.
 
-2. Bug fixes, small enhancements, some refactoring (where it makes sense) are welcome and it is the way most people contribute.
+2. Bug fixes, small enhancements, some refactoring (where it makes sense) are welcome and it is the way most people start contributing.
 
 3. If your changes are involved or you want to add some awesome new feature, talk to me before coding. It might save you lot of energy talking to me afterwards in your pull request.
 
@@ -12,7 +12,9 @@ Your contributions are welcome and appreciated. However, I would like to lay dow
 
 ### Style Guide
 
-I like my code to look pretty, and for your contribution to make it you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
+There is ESLint rules config, which is a good help for you.
+
+I like the code to look pretty, and for your contribution to make it, you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
 
 1. Formatting: 
 - indentation with spaces (4 spaces per tab stop)
@@ -20,24 +22,25 @@ I like my code to look pretty, and for your contribution to make it you need to 
 - do not use more then 1 consecutive empty line
 - use function definition instead of function expression
 - keep nested functions after return where possible
+- no commas
 
 3. Align variables and properties nicely
    ```js
    // GOOD
-   var some  = null;
-   var other = null;
-   var ok    = null;
+   var some  = null
+   var other = null
+   var ok    = null
    var obj   = {
       prop1    : 1,
       otherVar : 2,
       prop3    : 3
-   };
+   }
    ```
    ```js
    // BAD
-   var some = null;
-   var other = null;
-   var ok= null;
+   var some = null
+   var other = null
+   var ok= null
    var obj = {
       prop1: 1,
       otherProp2: 2,

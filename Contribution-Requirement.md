@@ -1,6 +1,6 @@
 Your contributions are welcome and appreciated. However, I would like to lay down a few requirements to save your time (and mine) when you submit a pull request.
 
-1. Do not submit contributions with pure code-refactoring that provides no benefits of speed or features. I know you want the code to look "your" way, so do I.
+1. Do not submit contributions with pure code-refactoring that provides no benefits of speed or features.
 
 2. Bug fixes, small enhancements, some refactoring (where it makes sense) are welcome and it is the way most people start contributing.
 
@@ -17,12 +17,12 @@ There is ESLint rules config, which is a good help for you.
 I like the code to look pretty, and for your contribution to make it, you need to make it look pretty. You can use any general style guide (for example https://github.com/airbnb/javascript). In particular I also look for this
 
 1. Formatting: 
+- no semicolons (except where they must be)
 - indentation with spaces (4 spaces per tab stop)
 - no lines with more then 120-140 chars
 - do not use more then 1 consecutive empty line
 - use function definition instead of function expression
 - keep nested functions after return where possible
-- no commas
 
 3. Align variables and properties nicely
    ```js
@@ -58,10 +58,10 @@ I like the code to look pretty, and for your contribution to make it, you need t
    }
    ```
    Anything else is bad.
-   * always use space after "if" and before "("
-   * always use { and } (except when the whole statement is one line)
+   * always use space after `if` and before `(`
+   * always use `{` and `}` (except when the whole statement is one line)
 
-5. Always use space after comma, semicolon:
+5. Always use space after comma, no space before `(` and `)`:
    ```js
    // GOOD
    function name(param1, param2, param3) {
@@ -74,8 +74,14 @@ I like the code to look pretty, and for your contribution to make it, you need t
       ...
    }
    ```
+   ```js
+   // BAD
+   function name( param1,param2,param3 ){
+      ...
+   }
+   ```
 
-6. Comments: alway put space after // or /* and before */
+6. Comments: alway put space after `//` or `/*` and before `*/`
    ```js
    // GOOD
    ```
